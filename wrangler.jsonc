@@ -9,7 +9,6 @@
     "run_worker_first": ["/api/*"]
   },
   "routes": [
-    { "pattern": "eclipse.stanislas.cloud", "custom_domain": true },
     { "pattern": "eclipse.stanislas.cloud/*", "zone_name": "stanislas.cloud" }
   ],
   "workers_dev": false,
