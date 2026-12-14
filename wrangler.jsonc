@@ -8,7 +8,10 @@
     "not_found_handling": "single-page-application",
     "run_worker_first": ["/api/*"]
   },
-  "routes": [{ "pattern": "eclipse.stanislas.cloud", "custom_domain": true }],
+  "routes": [
+    { "pattern": "eclipse.stanislas.cloud", "custom_domain": true },
+    { "pattern": "eclipse.stanislas.cloud/*", "zone_name": "stanislas.cloud" }
+  ],
   "workers_dev": false,
   "preview_urls": false
 }
